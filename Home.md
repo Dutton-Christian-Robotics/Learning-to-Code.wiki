@@ -6,4 +6,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 ## Lessons
 1. How the FTC robotics system works
 1. Setting-up a virtual robot simulator
-1. 
+1. Powering a motor
+1. How a mecanum drivetrain works
+1. Saving time with DRY
+1. Making a bot smarter: sensors
