@@ -10,3 +10,4 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. How a mecanum drivetrain works
 1. Saving time with DRY
 1. Making a bot smarter: sensors
+* OpMode versus LinearOpMode
