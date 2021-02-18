@@ -12,5 +12,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. Making a bot smarter: sensors
 1. Making a bot smarter: using encoders
 1. Making a bot smarter: odometry
+* Getting to know Android Studio
 * OpMode versus LinearOpMode
 * Mapping controllers to movement
