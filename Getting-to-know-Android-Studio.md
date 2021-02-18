@@ -6,5 +6,6 @@
 
 ### Concepts
 * Building / Running
+* Stop and Rerun
 * Refactoring
 
