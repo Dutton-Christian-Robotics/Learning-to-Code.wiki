@@ -9,6 +9,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. Powering a motor
 1. How a mecanum drivetrain works
 1. Saving time with DRY
+1. Complex driving
 1. Making a bot smarter: sensors
 1. Making a bot smarter: using encoders
 1. Making a bot smarter: odometry
