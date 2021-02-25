@@ -3,9 +3,11 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * developing code for FTC robotics using Android Studio and a virtual robot simulator
 * deploying code to a functioning FTC robot
 
-##Notes for each date
+## Notes for each date
 * [February 16, 2021](20210216)
 * [February 18, 2021](20210218)
+* [February 23, 2021](20210223)
+* [February 25, 2021](20210225)
 
 ## Lessons
 1. How the FTC robotics system works
