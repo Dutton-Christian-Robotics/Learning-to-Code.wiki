@@ -4,3 +4,5 @@
 * Isolate the impact of making those changes
     * properties files
     * modular architecture / separation of concerns
+* Promotes experimentation and improvement
+    * modular architecture
