@@ -22,4 +22,4 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Getting to know Android Studio](Getting-to-know-Android-Studio)
 * OpMode versus LinearOpMode
 * Mapping controllers to movement
-* [Important Concepts for Robotics Software Design](Important-Design-Concepts)
+* [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
