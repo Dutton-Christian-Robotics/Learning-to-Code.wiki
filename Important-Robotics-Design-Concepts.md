@@ -3,4 +3,4 @@
     * tune-able and performance constants
 * Isolate the impact of making those changes
     * properties files
-    * modular architecture
+    * modular architecture / separation of concerns
