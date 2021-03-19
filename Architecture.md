@@ -1,4 +1,4 @@
-## Progressively Better Architecture
+## Progressively Better
 The way we design and construct our code is important. Steps towards better architecture:
 1. All we have is the OpMode. All our functional code is written out each time in the OpMode.
 1. Still only have the OpMode, but now we wrap commonly used code in reusable functions/methods. _(DRY)_
