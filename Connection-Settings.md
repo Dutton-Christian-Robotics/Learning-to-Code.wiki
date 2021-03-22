@@ -1,5 +1,5 @@
 ## Production Robot
-System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hub, and one phone.
+System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hub, and one phone (Motorola E5 Play).
 * **Device name and SSID:** 15815-RC-A
 * **IP address:** http://192.168.43.1:8080/
 * **Password:** PXfj2fLWWWaB
