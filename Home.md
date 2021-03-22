@@ -9,6 +9,9 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [February 23, 2021](20210223)
 * [February 25, 2021](20210225)
 
+## General Information
+* [Connection settings](Connection-Settings) for DCS REV control systems
+
 ## Lessons
 1. How the FTC robotics system works
 1. Setting-up a virtual robot simulator
