@@ -5,7 +5,7 @@ System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hu
 * **Password:** PXfj2fLWWWaB
 
 ## Programming/Testing Robot
-System currently consists of two REV Expansion Hubs and two phones.
+System currently consists of two REV Expansion Hubs and two phones (Motorola G Play).
 * **Device name and SSID:** DIRECT-5q-15815-RC
 * **IP address:** http://192.168.49.1:8080
 * **Password:** 5XtRwSvZ
