@@ -1,0 +1,3 @@
+## Control Hub
+### Robot Controller app
+Since the Control Hub has no direct interface, software updates need to be side-loaded, either through the REV Hardware Client or through files downloaded on a computer and loaded onto the Control Hub. Official releases of the Driver Station and Robot Controller app [can be found in this repo](https://github.com/first-tech-challenge/ftcrobotcontroller/releases).
