@@ -12,4 +12,4 @@ A benefit of moving away from the basic level is that code becomes far more reus
 Code functions are augmented through sensory input and decision making. For example, information from wheel encoders allows the possibility of a "drive five feet forward" function.
 
 ## Purpose Based (name pending?)
-Information and code is structured
+Information and code is structured so that programs can be written not in lower-level code but in higher-level code that focuses on what the programmer wants to happen. Instead of "drive five feet forward", the robot could be told "drive to the depot."
