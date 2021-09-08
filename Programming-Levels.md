@@ -6,6 +6,10 @@ Control of a single motor—focused purely on how the motor functions, in terms 
 ## Coordination
 Combination of individual controllable elements into something human-meaningful (e.g. "drive forward"). Code at this level is generally un-intelligent. For example, drive functions are based on executing for a certain period of time—which has clear limitations.
 
+A benefit of moving away from the basic level is that code becomes far more reusable, in keeping with the principle of "Don't Repeat Yourself."
+
 ## Intelligent Coordination
 Code functions are augmented through sensory input and decision making. For example, information from wheel encoders allows the possibility of a "drive five feet forward" function.
 
+## Purpose Based (name pending?)
+Information and code is structured
