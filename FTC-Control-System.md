@@ -14,3 +14,6 @@ While we did not compete in events during the season, our competition robot cons
 
 ## Driver Hub
 For the 2021-2022 season, FTC debuted a new device. Similar to the Control Hub on the robot, the new Driver Hub is designed to replace the use of a cell phone. The plan for the season is to have the competition/production robot use the two hub devices, while the development robot(s) will use the older phone-based control system.
+
+## Why does this matter?
+While all variations of the FTC control system perform the same functions, there are differences in terms of how they're setup.
