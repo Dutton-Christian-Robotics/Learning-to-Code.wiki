@@ -14,7 +14,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 
 ## Lessons
 1. [The basics of the FTC robotic control system](FTC-Control-System)
-1. The levels of programming a robot
+1. [The levels of programming a robot](Programming-Levels)
 1. Setting-up a virtual robot simulator
 1. Powering a motor
 1. How a mecanum drivetrain works
