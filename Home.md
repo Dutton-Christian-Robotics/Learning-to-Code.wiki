@@ -16,6 +16,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [The basics of the FTC robotic control system](FTC-Control-System)
 1. [The levels of programming a robot](Programming-Levels)
 1. Setting-up a virtual robot simulator
+1. Opmodes
 1. Powering a motor
 1. How a mecanum drivetrain works
 1. Saving time with DRY
@@ -25,6 +26,5 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. Making a bot smarter: odometry
 1. [The importance of architecture](Architecture)
 * [Getting to know Android Studio](Getting-to-know-Android-Studio)
-* OpMode versus LinearOpMode
 * Mapping controllers to movement
 * [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
