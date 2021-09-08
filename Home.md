@@ -13,7 +13,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Connection settings](Connection-Settings) for DCS REV control systems
 
 ## Lessons
-1. How the FTC robotics system works
+1. The basics of the FTC robotic control system
 1. Setting-up a virtual robot simulator
 1. Powering a motor
 1. How a mecanum drivetrain works
