@@ -8,10 +8,12 @@ variables
 
 variable types
 
+variable declarations
+
 operators
 
 loops
 
 conditional statements
 
-boolean logic
+boolean logic and logical operators
