@@ -4,6 +4,8 @@ import
 
 class and instance
 
+overriding
+
 variables
 
 variable types
@@ -17,3 +19,6 @@ loops
 conditional statements
 
 boolean logic and logical operators
+
+annotations
+
