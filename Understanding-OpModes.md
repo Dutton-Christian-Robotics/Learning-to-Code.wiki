@@ -7,7 +7,7 @@ The code that you write to control an FTC robot is referred to as an "operationa
 * After the OpMode has initialized, the driver station presents a "play" button. Pressing this will execute the OpMode's main code. This is the period during which we say that the OpMode is "running."
 * At some point the OpMode will stop—either because the "stop" button was pressed on the controller, an automatic timer ended its countdown, or an error occurred in the OpMode.
 
-## OpMode Structures
+## OpMode Base Classes
 Each OpMode is written as a separate Java class that inherits from a parent class.
 ### OpMode
 This is the most basic parent class and contains a number of different methods for running code at different points of an OpMode's lifecycle.
