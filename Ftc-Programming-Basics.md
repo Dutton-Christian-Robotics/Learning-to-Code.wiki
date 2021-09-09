@@ -1,5 +1,3 @@
-import
-
 HardwareMap
 
 DcMotor
