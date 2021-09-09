@@ -1,0 +1,3 @@
+DRY
+
+Separation of Concerns
