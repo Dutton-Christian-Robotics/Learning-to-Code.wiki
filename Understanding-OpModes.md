@@ -15,3 +15,9 @@ This is the most basic parent class and contains a number of different methods f
 * `start()` can be used for code that needs to be run a single time when the OpMode starts
 * `loop()` is used for code that runs repeatedly while the OpMode is running.
 * `stop()` is called once when the OpMode is first stopped.
+
+### LinearOpMode
+This class inherits directly from `OpMode` and simplifies the process of writing a basic OpMode.
+* `runOpMode()` will contain all the code to be executed. It will be executed once the OpMode has been initialized.
+* The method should include a call to `waitForStart()`. This will pause execution until the start button has been pressed on the driver controller.
+* The presumption is that the code in the method will be called once and will run from start to end—hence while it's called a linear OpMode.
