@@ -1,0 +1,1 @@
+The simplest way of driving a robot is to power the motors on, run for a given time, and then turn the power off.
