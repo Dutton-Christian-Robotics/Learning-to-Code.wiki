@@ -14,9 +14,9 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Basic concepts for programming in Java](Basic-Concepts-for-Programming-in-Java)
 1. [Basic FTC programming concepts](Basic-FTC-Programming-Concepts)
 1. [Programming as a team](Team-Programming)
-1. [Simple Driving: powering a motor](Simple-Driving)
+1. [Simple Driving: powering a motor](Simplest-Driving)
+1. [Simple Driving: saving time with DRY](Simple-Driving-DRY)
 1. How a mecanum drivetrain works
-1. Saving time with DRY
 1. Complex driving
 1. Making a bot smarter: sensors
 1. Making a bot smarter: using encoders
