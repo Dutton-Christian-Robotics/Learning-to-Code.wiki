@@ -2,6 +2,8 @@ package
 
 import
 
+comments
+
 braces
 
 semicolons
