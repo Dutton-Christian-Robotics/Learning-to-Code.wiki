@@ -1,0 +1,1 @@
+In the previous example we saw how to save time by taking commonly called commands and putting them into a function.
