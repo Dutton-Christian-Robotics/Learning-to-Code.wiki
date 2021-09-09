@@ -11,6 +11,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [The levels of programming a robot](Programming-Levels)
 1. [Getting things setup](Getting-Setup)
 1. Opmodes
+1. [Important basic ideas](Basics)
 1. Powering a motor
 1. How a mecanum drivetrain works
 1. Saving time with DRY
