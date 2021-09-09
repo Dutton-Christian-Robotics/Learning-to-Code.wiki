@@ -16,6 +16,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Programming as a team](Team-Programming)
 1. [Simple Driving: powering a motor](Simplest-Driving)
 1. [Simple Driving: saving time with DRY](Simple-Driving-DRY)
+1. [Simple Driving: even DRYer](Simple-Driving-DRYer)
 1. How a mecanum drivetrain works
 1. Complex driving
 1. Making a bot smarter: sensors
