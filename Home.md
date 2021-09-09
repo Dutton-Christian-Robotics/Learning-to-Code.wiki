@@ -9,6 +9,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 ## Lessons
 1. [The basics of the FTC robotic control system](FTC-Control-System)
 1. [The levels of programming a robot](Programming-Levels)
+1. [Programming as a team](Team-Programming)
 1. [Getting things setup](Getting-Setup)
 1. [Understanding OpModes](Understanding-OpModes)
 1. [Basic concepts for programming in Java](Basic-Concepts-for-Programming-in-Java)
