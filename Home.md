@@ -18,8 +18,8 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Simple Driving: saving time with DRY](Simple-Driving-DRY)
 1. [Simple Driving: even DRYer](Simple-Driving-DRYer)
 1. How a mecanum drivetrain works
-1. Complex driving: turning and more
-1. Complex driving: combining motions
+1. Complex Driving: turning and more
+1. Complex Driving: combining motions
 1. Making a bot smarter: sensors
 1. Making a bot smarter: using encoders
 1. Making a bot smarter: odometry
