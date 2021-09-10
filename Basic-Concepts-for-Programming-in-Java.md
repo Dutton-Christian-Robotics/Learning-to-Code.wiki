@@ -1,11 +1,9 @@
 ## The very very basics
 Everything that happens in a computer program can be put into one of these categories:
+* Remember Something
+* Organize Something
 * Do Something
 * Decide Something
-* Remember Something
-
-They might not seem as important, but there is one more category:
-* Organize Something
 
 ## Remember Something
 
