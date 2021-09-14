@@ -11,6 +11,8 @@ variables
 
 variable types
 
+constants
+
 ## Organize Something
 package
 
