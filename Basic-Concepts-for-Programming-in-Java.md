@@ -24,7 +24,11 @@ braces
 
 semicolons
 
+functions/methods
+
+
 classes and instances
+
 
 ## Do Something
 
@@ -40,14 +44,12 @@ operators
 
 loops
 
+annotations
+
 
 ## Decide Something
 
 conditional statements
 
 boolean logic and logical operators
-
-annotations
-
-functions/methods
 
