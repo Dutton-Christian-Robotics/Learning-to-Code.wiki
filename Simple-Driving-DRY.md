@@ -6,3 +6,5 @@ One of the most common words of wisdom in programming is "[don't repeat yourself
 Rather than have separate power motor commands, have a drive function that calls them all together. Also create a reverse method and a stop driving method.
 
 Use a for loop to go forward and stop multiple times.
+
+Figure out how to work in showing a while() and do while() loops.
