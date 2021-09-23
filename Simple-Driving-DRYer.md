@@ -5,3 +5,5 @@ The answer comes in the form of another principle: the "[separation of concerns]
 * Giving the robot a specific set of instructions for what we want the robot to do during the OpMode.
 
 The second item is what's specific to that OpMode. The first item consists of the things that all OpModes need to know about and have access to. To prevent repeating ourselves, we're going to separate our "concerns." Code that is reusable—the robot capabilities—will go into its own Java file, where it can be called on by the OpModes that implement a specific set of instructions.
+
+In the robot class, code separate functions for forwards, backwards, and stop.
