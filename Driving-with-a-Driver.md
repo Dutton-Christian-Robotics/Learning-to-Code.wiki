@@ -5,3 +5,5 @@ Opmode objects come with two property variables, gamepad1 and gamepad2, each of 
 * knowing the buttons and controls available
 * properly interpreting values for each
 * responding to differential power
+
+need a new robot that can adjust its power
