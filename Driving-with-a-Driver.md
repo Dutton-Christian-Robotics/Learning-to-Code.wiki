@@ -10,3 +10,11 @@ Opmode objects come with two property variables, gamepad1 and gamepad2, each of 
 Types: analog and digital
 * left_stick_y, left_stick_x, right_stick_y, right_stick_x
 * quirks of the y axis
+* left_trigger, right_trigger
+* left_bumper, right_bumper
+* dpad_up, dpad_down, dpad_left, dpad_right
+* x, y, a, b
+
+## Other Controls
+* left_stick_button, right_stick_button
+* back, guide, start
