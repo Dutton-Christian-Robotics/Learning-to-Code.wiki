@@ -2,10 +2,6 @@ So far we've only looked at autonomous opmodes where we determine in advance wha
 
 Opmode objects come with two property variables, gamepad1 and gamepad2, each of which gives the ability to determine what buttons or sticks are pressed on the controller.
 
-* properly interpreting values for each
-* responding to differential power
-* need a new robot that can adjust its power
-
 ## Types of Controls
 * **analog:** responds with a numeric value with decimal values, usually between -1 and 1
 * **digital:** responds with an on or off, represented as either 0 or 1
