@@ -23,7 +23,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Understanding Gamepad Controllers](Understanding-Gamepad-Controllers)
 1. [Simple Driving with a Driver](Simple-Driving-with-a-Driver)
 1. [Better Driving with a Driver](Better-Driving-with-a-Driver)
-1. Updating Telemetry
+1. [Using Telemetry](Using-Telemetry)
 1. Getting code onto the robot
 1. [Complex Driving: combining motions](Complex-Driving)
 1. Making a bot smarter: sensors
