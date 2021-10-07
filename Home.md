@@ -43,3 +43,4 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 
 ## Agendas
 * [Tuesday October 5, 2021](2021_10_05)
+* [Tuesday October 12, 2021](2021_10_12)
