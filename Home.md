@@ -26,6 +26,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Using Telemetry](Using-Telemetry)
 1. [Getting code onto the robot](Getting-code-onto-the-robot)
 1. [Complex Driving: combining motions](Complex-Driving)
+1. [Evolving Autonomous OpModes](Evolving-Autonomous-OpModes)
 1. Making a bot smarter: sensors
 1. Making a bot smarter: using encoders
 1. Making a bot smarter: odometry
