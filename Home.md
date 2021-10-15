@@ -27,9 +27,9 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Getting code onto the robot](Getting-code-onto-the-robot)
 1. [Complex Driving: combining motions](Complex-Driving)
 1. [Evolving Autonomous OpModes](Evolving-Autonomous-OpModes)
-1. Making a bot smarter: sensors
-1. Making a bot smarter: using encoders
-1. Making a bot smarter: odometry
+1. [Making autonomous smarter: sensors](Using-Sensors)
+1. Making autonomous smarter: using encoders
+1. Making autonomous smarter: odometry
 1. [Refining Driver Control](Refining-Driver-Control)
 1. Configuring the control system
 1. [The importance of architecture](Architecture)
