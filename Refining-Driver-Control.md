@@ -1,0 +1,1 @@
+Use math to dampen/attenuate turning (e.g. if you want to turn, you need to really push the stick. Little pushes won't do much)
