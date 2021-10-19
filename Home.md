@@ -47,3 +47,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Tuesday October 5, 2021](2021_10_05)
 * [Tuesday October 12, 2021](2021_10_12)
 * [Tuesday October 19, 2021](2021_10_19)
+* Tuesday October 26, 2021
+* Thursday October 28, 2021
+* Tuesday November 2, 2021
+* Thursday November 4, 2021
