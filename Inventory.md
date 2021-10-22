@@ -4,3 +4,7 @@
 
 - Game controllers: 6
 - Webcams: 3 (?)
+
+### Phones
+- Motorola E5 Play: 1
+- Motorola G Play: 2
