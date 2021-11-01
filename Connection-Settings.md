@@ -1,5 +1,5 @@
 ## Production Robot
-System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hub, and one phone (Motorola E5 Play).
+System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hub, and a REV Driver Hub (REV-31-1596). A Motorola E5 Play phone can serve as a backup driver station.
 * **Device name and SSID:** 15815-A-RC
 * **IP address:** http://192.168.43.1:8080/
 * **Password:** PXfj2fLWWWaB
