@@ -52,3 +52,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * Thursday October 28, 2021
 * Tuesday November 2, 2021
 * Thursday November 4, 2021
+
+## The Future
+* [Future Plans]
