@@ -5,6 +5,8 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 
 ## General Information
 * [Connection settings](Connection-Settings) for DCS REV control systems
+* [Future Plans](Future-Plans)
+* [Things We've Learned](Things-We've-Learned)
 
 ## Lessons
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
@@ -52,6 +54,3 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * Thursday October 28, 2021
 * Tuesday November 2, 2021
 * Thursday November 4, 2021
-
-## The Future
-* [Future Plans]
