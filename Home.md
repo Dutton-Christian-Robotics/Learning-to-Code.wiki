@@ -8,6 +8,10 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Future Plans](Future-Plans)
 * [Things We've Learned](Things-We've-Learned)
 
+## Agendas
+* [Tuesday September 6, 2022](2022_09_06)
+* [Thursday September 8, 2022](2022_09_08)
+
 ## Lessons
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
 1. [The levels of programming a robot](Programming-Levels)
@@ -46,7 +50,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [February 23, 2021](20210223)
 * [February 25, 2021](20210225)
 
-## Agendas
+## Old Agendas
 ### 2021-2022
 * [Tuesday October 5, 2021](2021_10_05)
 * [Tuesday October 12, 2021](2021_10_12)
@@ -55,7 +59,3 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * Thursday October 28, 2021
 * Tuesday November 2, 2021
 * Thursday November 4, 2021
-
-### 2022-2023
-* [Tuesday September 6, 2022](2022_09_06)
-* [Thursday September 8, 2022](2022_09_08)
