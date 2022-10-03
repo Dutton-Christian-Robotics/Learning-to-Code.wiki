@@ -34,7 +34,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [How a mecanum drivetrain works](The-Mecanum-Drivetrain)
 1. [Simple Driving: DRYer still?](Simple-Driving-DRYerer)
 1. [Understanding Gamepad Controllers](Understanding-Gamepad-Controllers)
-1. [Simple Driving with a Driver](Simple-Driving-with-a-Driver)
+1. [Basic Driving with a Driver](Basic-Driving-with-a-Driver)
 1. [Better Driving with a Driver](Better-Driving-with-a-Driver)
 1. [Using Telemetry](Using-Telemetry)
 1. [Getting code onto the robot](Getting-code-onto-the-robot)
