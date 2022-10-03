@@ -1,4 +1,4 @@
-Things that need to be addressed with "simple" driver controlled driving:
+Things that need to be addressed with "basic" driver controlled driving:
 
 - Everything is full power; no finesse with analog controls
 - Actions are "blocking"—only one can happen at a time (show revamped OpMode)
