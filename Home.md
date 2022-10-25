@@ -54,6 +54,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * Mapping controllers to movement
 * [Deploying code using Android Studio](Deploying-code-using-Android-Studio)
 * [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
+* [Things to consider in designing driver controls](Designing-Driver-Controls)
 
 ## Notes for each date
 * [February 16, 2021](20210216)
