@@ -19,3 +19,5 @@ Types: analog and digital
 Not available on all controllers, and some don't work predictably 
 * left_stick_button, right_stick_button
 * back, guide, start
+* touchpad_finger_1, touchpad_finger_1_x, touchpad_finger_1_y
+* touchpad_finger_2, touchpad_finger_2_x, touchpad_finger_2_y
