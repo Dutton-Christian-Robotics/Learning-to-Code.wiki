@@ -10,18 +10,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Programmers 2022-2023](Programming-Team)
 
 ## Agendas
-* [Tuesday September 6, 2022](2022_09_06)
-* [Thursday September 8, 2022](2022_09_08)
-* [Tuesday September 13, 2022](2022_09_13)
-* [Thursday September 15, 2022](2022_09_15)
-* [Tuesday September 20, 2022](2022_09_20)
-* [Tuesday September 27, 2022](2022_09_27)
-* [Thursday September 29, 2022](2022_09_29)
-* [Tuesday October 4, 2022](2022_10_04)
-* [Thursday October 6, 2022](2022_10_06)
-* [Tuesday October 11, 2022](2022_10_11)
-* [Tuesday October 18, 2022](2022_10_18)
-* [Remaining Topics 2022](Remaining-Topics-2022)
 
 ## Lessons
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
@@ -63,6 +51,20 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [February 25, 2021](20210225)
 
 ## Old Agendas
+### 2022-2023
+* [Tuesday September 6, 2022](2022_09_06)
+* [Thursday September 8, 2022](2022_09_08)
+* [Tuesday September 13, 2022](2022_09_13)
+* [Thursday September 15, 2022](2022_09_15)
+* [Tuesday September 20, 2022](2022_09_20)
+* [Tuesday September 27, 2022](2022_09_27)
+* [Thursday September 29, 2022](2022_09_29)
+* [Tuesday October 4, 2022](2022_10_04)
+* [Thursday October 6, 2022](2022_10_06)
+* [Tuesday October 11, 2022](2022_10_11)
+* [Tuesday October 18, 2022](2022_10_18)
+* [Remaining Topics 2022](Remaining-Topics-2022)
+
 ### 2021-2022
 * [Tuesday October 5, 2021](2021_10_05)
 * [Tuesday October 12, 2021](2021_10_12)
