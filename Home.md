@@ -48,12 +48,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
 * [Things to consider in designing driver controls](Designing-Driver-Controls)
 
-## Notes for each date
-* [February 16, 2021](20210216)
-* [February 18, 2021](20210218)
-* [February 23, 2021](20210223)
-* [February 25, 2021](20210225)
-
 ## Old Agendas
 ### 2022-2023
 * [Tuesday September 6, 2022](2022_09_06)
@@ -77,3 +71,9 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * Thursday October 28, 2021
 * Tuesday November 2, 2021
 * Thursday November 4, 2021
+
+### 2020-2021
+* [February 16, 2021](20210216)
+* [February 18, 2021](20210218)
+* [February 23, 2021](20210223)
+* [February 25, 2021](20210225)
