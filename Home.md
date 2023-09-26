@@ -7,7 +7,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Connection settings](Connection-Settings) for DCS REV control systems
 * [Future Plans](Future-Plans)
 * [Things We've Learned](Things-We've-Learned)
-* [Programmers 2022-2023](Programming-Team)
 
 ## Agendas
 * [Tuesday September 5, 2023](2023_09_05)
