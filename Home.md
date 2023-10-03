@@ -14,7 +14,8 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Thursday September 14, 2023](2023_09_14)
 * [Tuesday September 19, 2023](2023_09_19)
 * [Tuesday September 26, 2023](2023_09_26)
-* [Tuesday September 28, 2023](2023_09_28)
+* [Thursday September 28, 2023](2023_09_28)
+* [Tuesday October 3, 2023](2023_10_03)
 
 ## Lessons
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
