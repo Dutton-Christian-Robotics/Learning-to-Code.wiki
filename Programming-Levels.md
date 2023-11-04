@@ -13,3 +13,6 @@ Code functions are augmented through sensory input and decision making. For exam
 
 ## Purpose Based (name pending?)
 Information and code is structured so that programs can be written not in lower-level code but in higher-level code that focuses on what the programmer wants to happen. Instead of "drive five feet forward", the robot could be told "drive to the depot."
+
+## Competition Based (name pending?)
+As code runs it stores match-specific information. What color is the alliance? What position is the randomization element? This allows OpModes to be written in a more clearly labeled way (e.g. whenBlueAlliance() )
