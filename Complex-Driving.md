@@ -7,5 +7,5 @@ One of the benefits of mecanum wheels is not only can they perform 10 different 
 
 ## Directions
 - Forward = +
-- Strafe Left = +
-- Turn = ?
+- Strafe Right = +
+- Turn Right = +
