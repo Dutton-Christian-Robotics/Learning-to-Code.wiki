@@ -9,17 +9,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
-* [Tuesday September 5, 2023](2023_09_05)
-* [Tuesday September 12, 2023](2023_09_12)
-* [Thursday September 14, 2023](2023_09_14)
-* [Tuesday September 19, 2023](2023_09_19)
-* [Tuesday September 26, 2023](2023_09_26)
-* [Thursday September 28, 2023](2023_09_28)
-* [Tuesday October 3, 2023](2023_10_03)
-* [Thursday October 5, 2023](2023_10_05)
-* Tuesday October 10, 2023: no coding because of limited number of programmers
-* Thursday October 12, 2023: Roberts out of town
-* [Tuesday October 17, 2023](2023_10_17)
 
 ## Lessons
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
@@ -55,6 +44,20 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things to consider in designing driver controls](Designing-Driver-Controls)
 
 ## Old Agendas
+### 2023-2024
+* [Tuesday September 5, 2023](2023_09_05)
+* [Tuesday September 12, 2023](2023_09_12)
+* [Thursday September 14, 2023](2023_09_14)
+* [Tuesday September 19, 2023](2023_09_19)
+* [Tuesday September 26, 2023](2023_09_26)
+* [Thursday September 28, 2023](2023_09_28)
+* [Tuesday October 3, 2023](2023_10_03)
+* [Thursday October 5, 2023](2023_10_05)
+* Tuesday October 10, 2023: no coding because of limited number of programmers
+* Thursday October 12, 2023: Roberts out of town
+* [Tuesday October 17, 2023](2023_10_17)
+
+
 ### 2022-2023
 * [Tuesday September 6, 2022](2022_09_06)
 * [Thursday September 8, 2022](2022_09_08)
