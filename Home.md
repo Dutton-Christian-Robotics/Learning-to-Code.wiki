@@ -12,9 +12,9 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Tuesday September 3, 2024](2024_09_03)
 * [Tuesday September 10, 2024](2024_09_10)
 ## Lessons
+1. [The basics of the FTC robotic control system](FTC-Control-System)
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
 1. [The levels of programming a robot](Programming-Levels)
-1. [The basics of the FTC robotic control system](FTC-Control-System)
 1. [Getting things setup](Getting-Setup)
 1. [Basic concepts for programming in Java](Basic-Concepts-for-Programming-in-Java)
 1. [Basic FTC programming concepts](Basic-FTC-Programming-Concepts)
