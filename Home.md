@@ -11,6 +11,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 ## Agendas
 * [Tuesday September 3, 2024](2024_09_03)
 * [Tuesday September 10, 2024](2024_09_10)
+* [Thursday September 12, 2024](2024_09_12)
 ## Lessons
 1. [About competitive robotics](About-Competitive-Robotics)
 1. [The basics of the FTC robotic control system](FTC-Control-System)
