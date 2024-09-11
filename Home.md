@@ -14,6 +14,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Thursday September 12, 2024](2024_09_12)
 ## Lessons
 1. [About competitive robotics](About-Competitive-Robotics)
+1. [Programming: The Really Big Picture](Programming-Big-Picture)
 1. [The basics of the FTC robotic control system](FTC-Control-System)
 1. [All about USB](USB-Basics)
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
