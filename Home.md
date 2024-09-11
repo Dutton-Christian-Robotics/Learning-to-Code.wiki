@@ -14,6 +14,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 ## Lessons
 1. [About Competitive Robotics](About-Competitive-Robotics)
 1. [The basics of the FTC robotic control system](FTC-Control-System)
+1. [All about USB](USB-Basics)
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
 1. [The levels of programming a robot](Programming-Levels)
 1. [Getting things setup](Getting-Setup)
