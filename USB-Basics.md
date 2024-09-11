@@ -11,4 +11,12 @@ Unfortunately, USB has grown to be more than just "one thing." There are two asp
 
 ## USB Speed
 The following terms refer to the "generations" of USB speeds.
-* 1.x: the original and slowest. In addition to not sending information very fast, when used to recharge devices they provide the least amount of power so devices will recharge much slower.
+* 1.x (1996, 1998): the original and slowest. In addition to not sending information very fast, when used to recharge devices they provide the least amount of power so devices will recharge much slower.
+* 2.x(2000): faster, though still not generally fast enough for video. Does allow for faster charging.
+* 3.x (2008, 2013, 2017): much faster (e.g. 5x faster or more than 2.x). Supports video.
+* 4.x (2019, 2022): while it exists and it's even faster than 3.x, very few computers, devices, or products use USB4.
+
+## USB Connectors
+In FTC robotics, the USB speed doesn't generally matter. Most connections within the control system that use USB use either 1.x or 2.x
+
+Much more important is the fact that not all USB connectors are the same.
