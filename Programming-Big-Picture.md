@@ -16,6 +16,19 @@ Single "chips" containing micro- and even nano-scale electrical circuits based o
 ### Physical Interfaces
 A combination of physical plugs, receptacles, and cables that allow information to be passed from one computing device to a connected peripheral.
 
+Physical interfaces are usually composed of "male" connectors or plus which connect to "female" receptacles.
+
+Examples of "general purpose" interfaces:
+* USB
+* Thunderbolt
+* Lightning
+
+Examples of video-specific interfaces: 
+* HDMI
+* VGA
+* DVI
+* DisplayPort
+
 ### Networking
 
 ### Input
