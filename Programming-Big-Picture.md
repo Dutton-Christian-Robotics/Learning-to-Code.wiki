@@ -15,7 +15,7 @@ Single "chips" containing micro- and even nano-scale electrical circuits based o
 
 ### Input
 Combinations of physical and electrical components that provide information input to a computer or device
-* Keyboards: mechanical or pseudo-mechanical devices that usually take the form of "buttons"
+* Keyboards: mechanical or pseudo-mechanical devices that usually take the form of "buttons" or sets of buttons
 * Pointing devices: mice, trackpads, trackballs, joysticks, tablet styluses
 * Motion sensors: accelerometers, gyroscopes—things that allow the sensing of position and movement through space
 * Combination devices: gamepad controllers technically combine keys/buttons and pointing devices—and possibly even motion sensors
