@@ -62,3 +62,11 @@ Examples include:
 * Near-field Communication (NFC): very short range interface, usually for mobile phones to send payment information to credit card terminals in stores.
 * Cellular communication: mobile phones (though also laptops with the appropriate transmitter/receiver) communicate voice and data information using these special networks. The technology has advanced through a number of types and generations, with communication speeds generally increasing over time.
 
+
+## Software
+Software is called for soft because of the ways it's different from hardware. First, you can't touch it—it's not tangible. Second, it can usually be readily changed. Software is simply data or information stored in an electronic format which takes the form of instructions that hardware can "execute." As data, software exists on long-term storage or in RAM.
+
+Software exists at many levels:
+* **Low-Level:** very basic instructions the computer needs in order to access inputs and outputs and to process information.
+* **Operating System:** while we experience operating systems every day (e.g. Windows, Mac, Android, iOS), they're hard to define. OSes are the level of software that take care of basic tasks like reading and writing files to storage and defining how users can interact with their computer or device. OSes create the tools used by app/programs to accomplish more specific goals.
+* **Applications/Programs:** Now generally known as "apps"—though that term seems to have only really become popular with the rise of smartphones. Apps are specific programs that accomplish specific purposes.
