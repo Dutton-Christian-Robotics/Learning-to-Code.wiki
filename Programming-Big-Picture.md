@@ -64,9 +64,15 @@ Examples include:
 
 
 ## Software
-Software is called for soft because of the ways it's different from hardware. First, you can't touch it—it's not tangible. Second, it can usually be readily changed. Software is simply data or information stored in an electronic format which takes the form of instructions that hardware can "execute." As data, software exists on long-term storage or in RAM.
+Software is called "soft" because of the ways it's different from hardware. First, you can't touch it—it's not tangible. Second, it can usually be readily changed. Software is simply data or information stored in an electronic format which takes the form of instructions that hardware can "execute." As data, software exists on long-term storage or in RAM.
 
 Software exists at many levels:
 * **Low-Level:** very basic instructions the computer needs in order to access inputs and outputs and to process information.
 * **Operating System:** while we experience operating systems every day (e.g. Windows, Mac, Android, iOS), they're hard to define. OSes are the level of software that take care of basic tasks like reading and writing files to storage and defining how users can interact with their computer or device. OSes create the tools used by app/programs to accomplish more specific goals.
 * **Applications/Programs:** Now generally known as "apps"—though that term seems to have only really become popular with the rise of smartphones. Apps are specific programs that accomplish specific purposes.
+
+
+## Firmware
+Technically, there is one additional category that lives somewhere between software and hardware—as the term "firm" might suggest. Rather than being "between" it's more like it's a bit of both. Firmware refers to specific software that's physically "burned" into hardware. This code is almost always at the "Low-Level" of software, and includes the most basic instructions that a device needs to turn on and function. If you've heard the term BIOS, then you've heard about firmware.
+
+Generally speaking, firmware is read-only. It cannot be changed or updated. In some instances, a device's firmware may be "flashable"—which means that there is a process by which it can be updated, though it's not a process that most normal users would be comfortable doing.
