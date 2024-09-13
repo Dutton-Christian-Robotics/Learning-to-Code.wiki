@@ -23,6 +23,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [The levels of programming a robot](Programming-Levels)
 1. [Getting things setup](Getting-Setup)
 1. [Basic concepts for programming in Java](Basic-Concepts-for-Programming-in-Java)
+1. [You programming environment)[Programming-Environment]
 1. [Basic FTC programming concepts](Basic-FTC-Programming-Concepts)
 1. [Programming as a team](Team-Programming)
 1. [Understanding OpModes](Understanding-OpModes)
