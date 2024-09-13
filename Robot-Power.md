@@ -1,0 +1,1 @@
+FTC Robots are powered by a 12V main battery.
