@@ -17,6 +17,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Computing: the really big picture](Computing%3A-the-really-big-picture)
 1. [As a programmer, you kneed to know...](Programmer-Knowledge)
 1. [The basics of the FTC robotic control system](FTC-Control-System)
+1. [Powering a robot](Robot-Power)
 1. [All about USB](USB-Basics)
 1. [Three Areas You Need to Know to be a Great Robotics Programmer](Three-Areas-of-Knowledge)
 1. [The levels of programming a robot](Programming-Levels)
