@@ -9,10 +9,10 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
-* [Tuesday September 3, 2024](2024_09_03)
-* [Tuesday September 10, 2024](2024_09_10)
-* [Thursday September 12, 2024](2024_09_12)
 * [Tuesday September 17, 2024](2024_09_17)
+* [Thursday September 12, 2024](2024_09_12)
+* [Tuesday September 10, 2024](2024_09_10)
+* [Tuesday September 3, 2024](2024_09_03)
 
 ## Lessons
 1. [About competitive robotics](About-Competitive-Robotics)
