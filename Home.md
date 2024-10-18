@@ -54,6 +54,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Refining Driver Control](Refining-Driver-Control)
 1. Configuring the control system
 1. [The importance of architecture](Architecture)
+1. [The robot handoff](Handoff)
 * [Getting to know Android Studio](Getting-to-know-Android-Studio)
 * Mapping controllers to movement
 * [Deploying code using Android Studio](Deploying-code-using-Android-Studio)
