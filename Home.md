@@ -9,6 +9,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
+* [Thursday October 17, 2024](2024_10_17)
 * [Tuesday October 15, 2024](2024_10_15)
 * [Tuesday October 8, 2024](2024_10_08)
 * [Thursday October 3, 2024](2024_10_03)
