@@ -9,17 +9,10 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
-* [Thursday October 17, 2024](2024_10_17)
-* [Tuesday October 15, 2024](2024_10_15)
-* [Tuesday October 8, 2024](2024_10_08)
-* [Thursday October 3, 2024](2024_10_03)
-* [Tuesday October 1, 2024](2024_10_01)
-* [Thursday September 26, 2024](2024_09_26)
-* [Tuesday September 24, 2024](2024_09_24)
-* [Tuesday September 17, 2024](2024_09_17)
-* [Thursday September 12, 2024](2024_09_12)
-* [Tuesday September 10, 2024](2024_09_10)
-* [Tuesday September 3, 2024](2024_09_03)
+* [Thursday September 11, 2025](2025_09_11)
+* [Tuesday September 9, 2025](2025_09_09)
+* [Thursday September 4, 2025](2025_09_04)
+* [Tuesday September 2, 2025](2025_09_02)
 
 ## Lessons
 1. [About competitive robotics](About-Competitive-Robotics)
@@ -62,6 +55,19 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things to consider in designing driver controls](Designing-Driver-Controls)
 
 ## Old Agendas
+### 2024-2025
+* [Thursday October 17, 2024](2024_10_17)
+* [Tuesday October 15, 2024](2024_10_15)
+* [Tuesday October 8, 2024](2024_10_08)
+* [Thursday October 3, 2024](2024_10_03)
+* [Tuesday October 1, 2024](2024_10_01)
+* [Thursday September 26, 2024](2024_09_26)
+* [Tuesday September 24, 2024](2024_09_24)
+* [Tuesday September 17, 2024](2024_09_17)
+* [Thursday September 12, 2024](2024_09_12)
+* [Tuesday September 10, 2024](2024_09_10)
+* [Tuesday September 3, 2024](2024_09_03)
+
 ### 2023-2024
 * [Tuesday September 5, 2023](2023_09_05)
 * [Tuesday September 12, 2023](2023_09_12)
