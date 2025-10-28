@@ -55,6 +55,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Deploying code using Android Studio](Deploying-code-using-Android-Studio)
 * [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
 * [Things to consider in designing driver controls](Designing-Driver-Controls)
+* [Stop Repeating Yourself by Using Loops](Programming-With-Loops)
 
 ## Old Agendas
 ### 2024-2025
