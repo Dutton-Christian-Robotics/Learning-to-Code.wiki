@@ -2,6 +2,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * writing code in the Java programming language
 * developing code for FTC robotics using Android Studio and a virtual robot simulator
 * deploying code to a functioning FTC robot
+* writing code as part of a team of programmers
 
 ## General Information
 * [Connection settings](Connection-Settings) for DCS REV control systems
