@@ -5,6 +5,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * writing code as part of a team of programmers
 
 ## General Information
+* [Start of Season Checklist](Start-Of-Season-Checklist)
 * [Connection settings](Connection-Settings) for DCS REV control systems
 * [Future Plans](Future-Plans)
 * [Things We've Learned](Things-We've-Learned)
