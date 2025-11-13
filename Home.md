@@ -11,6 +11,13 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
+* [Thursday December 11, 2025](2025_12_11)
+* [Tuesday December 9, 2025](2025_12_09)
+* [Thursday December 4, 2025](2025_12_04)
+* [Tuesday December 2, 2025](2025_12_02)
+* [Thursday November 25, 2025](2025_11_25)?
+* [Thursday November 20, 2025](2025_11_20)
+* [Tuesday November 18, 2025](2025_11_18)
 * [Tuesday November 12, 2025](2025_11_12)
 * [Tuesday November 4, 2025](2025_11_04)
 * [Thursday September 18, 2025](2025_09_18)
