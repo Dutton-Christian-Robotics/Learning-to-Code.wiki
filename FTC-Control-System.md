@@ -7,7 +7,7 @@ The control system is comprised of a driver-side control system and a robot-side
 |  | Thinking | Doing |
 | --- | --- | --- |
 | **Driver** | Phone or Driver Hub | Game Controllers |
-| **Robot** | Phone or Control Hub | Extension Hub |
+| **Robot** | Phone or Control Hub | Motors, Sensors, etc |
 
 ## Thinking vs Doing
 
