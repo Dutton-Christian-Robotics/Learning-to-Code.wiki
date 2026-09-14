@@ -11,21 +11,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
-* [Thursday December 11, 2025](2025_12_11)
-* [Tuesday December 9, 2025](2025_12_09)
-* [Thursday December 4, 2025](2025_12_04)
-* [Tuesday December 2, 2025](2025_12_02)
-* [Thursday November 25, 2025](2025_11_25)?
-* [Thursday November 20, 2025](2025_11_20)
-* [Tuesday November 18, 2025](2025_11_18)
-* [Tuesday November 12, 2025](2025_11_12)
-* [Tuesday November 4, 2025](2025_11_04)
-* [Thursday September 18, 2025](2025_09_18)
-* [Tuesday September 16, 2025](2025_09_16)
-* [Thursday September 11, 2025](2025_09_11)
-* [Tuesday September 9, 2025](2025_09_09)
-* [Thursday September 4, 2025](2025_09_04)
-* [Tuesday September 2, 2025](2025_09_02)
+
 
 ## Lessons
 1. [About competitive robotics](About-Competitive-Robotics)
@@ -69,6 +55,23 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Stop Repeating Yourself by Using Loops](Programming-With-Loops)
 
 ## Old Agendas
+### 2025-2026
+* [Thursday December 11, 2025](2025_12_11)
+* [Tuesday December 9, 2025](2025_12_09)
+* [Thursday December 4, 2025](2025_12_04)
+* [Tuesday December 2, 2025](2025_12_02)
+* [Thursday November 25, 2025](2025_11_25)?
+* [Thursday November 20, 2025](2025_11_20)
+* [Tuesday November 18, 2025](2025_11_18)
+* [Tuesday November 12, 2025](2025_11_12)
+* [Tuesday November 4, 2025](2025_11_04)
+* [Thursday September 18, 2025](2025_09_18)
+* [Tuesday September 16, 2025](2025_09_16)
+* [Thursday September 11, 2025](2025_09_11)
+* [Tuesday September 9, 2025](2025_09_09)
+* [Thursday September 4, 2025](2025_09_04)
+* [Tuesday September 2, 2025](2025_09_02)
+
 ### 2024-2025
 * [Thursday October 17, 2024](2024_10_17)
 * [Tuesday October 15, 2024](2024_10_15)
