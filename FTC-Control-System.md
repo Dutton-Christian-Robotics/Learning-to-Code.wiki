@@ -42,3 +42,8 @@ The general plan for future seasons is to have the competition/production robot 
 
 ## Why does this matter?
 While all variations of the FTC control system perform the same functions, there are differences in terms of how they're setup. This includes which type of USB cables are required to connect components and whether USB hubs or dongles are required to manage those connections.
+
+## Lights on the Control Hub
+- Solid Blue: hub is OK, waiting for a connection to a driver station
+- Solid Green: hub is OK and is talking to a driver station
+- Blinking Orange: have you checked your battery connections?
