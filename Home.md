@@ -52,6 +52,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Getting to know Android Studio](Getting-to-know-Android-Studio)
 * Mapping controllers to movement
 * [Deploying code using Android Studio](Deploying-code-using-Android-Studio)
+* [Important Computer Science Principles](Important-Computer-Science-Principles)
 * [Important Concepts for Robotics Software Design](Important-Robotics-Design-Concepts)
 * [Things to consider in designing driver controls](Designing-Driver-Controls)
 * [Stop Repeating Yourself by Using Loops](Programming-With-Loops)
