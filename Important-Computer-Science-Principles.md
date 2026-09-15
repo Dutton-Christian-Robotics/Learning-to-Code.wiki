@@ -8,4 +8,6 @@ One of the most common words of wisdom in programming is "don't repeat yourself"
 
 Another key principle builds off of dry: the "separation of concerns." This principle suggests that rather than have one section of code that does a *lot* of things, make those into separate sections instead.
 
+In the context of robotics, SoC suggests that you shouldn't have your OpMode do all the work of both setting up your robot and then running the commands that constitute the actions during game play.
+
 ## Single Responsibility
