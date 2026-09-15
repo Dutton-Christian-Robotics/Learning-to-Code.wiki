@@ -31,7 +31,6 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 1. [Programming as a team](Team-Programming)
 1. [Understanding OpModes](Understanding-OpModes)
 1. [Simple Driving: powering a motor](Simplest-Driving)
-1. [Programming Principles to Make Life Easier](Programming-Principles)
 1. [Simple Driving: saving time with DRY](Simple-Driving-DRY)
 1. [Simple Driving: even DRYer](Simple-Driving-DRYer)
 1. [How a mecanum drivetrain works](The-Mecanum-Drivetrain)
