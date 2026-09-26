@@ -40,7 +40,7 @@ For the 2021-2022 season, FTC debuted a new device. Similar to the Control Hub o
 
 The general plan for future seasons is to have the competition/production robot use the two hub devices, while the development robot(s) will use the older phone-based control system if no hubs are available.
 
-## Why does this matter?
+## Why Does This Matter?
 While all variations of the FTC control system perform the same functions, there are differences in terms of how they're setup. This includes which type of USB cables are required to connect components and whether USB hubs or dongles are required to manage those connections.
 
 ## Lights on the Control Hub
