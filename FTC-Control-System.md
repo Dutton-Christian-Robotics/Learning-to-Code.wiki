@@ -47,3 +47,4 @@ While all variations of the FTC control system perform the same functions, there
 - Solid Blue: hub is OK, waiting for a connection to a driver station
 - Solid Green: hub is OK and is talking to a driver station
 - Blinking Orange: have you checked your battery connections?
+- Alternately Blinking Teal and Magenta: the driver station is connected to the Control Hub and is configuring the device
