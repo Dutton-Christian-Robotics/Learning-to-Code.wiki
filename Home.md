@@ -11,6 +11,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 
 ## Agendas
+* [Monday October 19, 2026](2026-10-19)
 * [Tuesday October 13, 2026](2026-10-13)
 * [Monday October 12, 2026](2026-10-12)
 * [Tuesday October 6, 2026](2026-10-06)
