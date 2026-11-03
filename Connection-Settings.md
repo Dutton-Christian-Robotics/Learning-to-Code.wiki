@@ -1,5 +1,5 @@
 ```diff
-- NEEDS UPDATING FOR 21/22 FREIGHT FRENZY
+- NEEDS UPDATING
 ```
 
 ## Production Robot
@@ -12,6 +12,7 @@ System currently consists of a REV Control Hub (REV-31-1591), a REV Expansion Hu
 * **Device name and SSID:** 15815-B-RC
 * **IP address:** http://192.168.43.1:8080/
 * **Password:** PXfj2fLWWWaB
+### C Device
 
 ## Programming/Testing Robot
 System currently consists of two REV Expansion Hubs and two phones (Motorola G Play).
