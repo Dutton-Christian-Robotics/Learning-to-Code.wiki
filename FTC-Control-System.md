@@ -1,8 +1,8 @@
 ## Overview of the Control System
 
-FTC robots currently use the REV DUO control system.
-
 FTC uses the term "control system" to refer to the hardware and software that makes it possible for the hardware of a robot to be controlled by code written in Scratch or Java.
+
+FTC robots currently use the REV DUO control system, which has been in use since roughly 2014.
 
 The control system is comprised of a driver-side control system and a robot-side control system. Each side is composed of "thinking" and "doing" components.
 
