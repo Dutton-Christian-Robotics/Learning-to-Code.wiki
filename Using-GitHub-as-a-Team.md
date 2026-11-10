@@ -1,0 +1,5 @@
+- DCS computers on DCS wifi may get blocked somewhere in the GitHub sign-up process.
+- To get around this, sign-in to GitHub using the DCS Google account *as if* you already had an account with GitHub.
+- Sysadmin may need to make sure DCS accounts can be used by GitHub
+- Sysadmin will need to make sure that any email coming from @*github.com is not blocked, otherwise they'll never get "you're invited to a team" emails
+- Android Studio will need a personal access token for connecting.
