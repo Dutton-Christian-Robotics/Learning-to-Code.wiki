@@ -9,6 +9,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Connection settings](Connection-Settings) for DCS REV control systems
 * [Future Plans](Future-Plans)
 * [Things We've Learned](Things-We've-Learned)
+* [Using GitHub as a Team[(Using-GitHub-as-a-Team)
 
 ## Agendas
 * [Monday October 19, 2026](2026-10-19)
