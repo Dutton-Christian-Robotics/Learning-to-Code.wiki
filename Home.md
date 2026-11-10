@@ -10,7 +10,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Future Plans](Future-Plans)
 * [Things We've Learned](Things-We've-Learned)
 * [Using GitHub as a Team](Using-GitHub-as-a-Team)
-* [Using the goBilda Pinpoint](Using-the-goBilda-Pinpoint)
+* [Robot Localization](Robot-Localization)
 
 ## Agendas
 * [Monday October 19, 2026](2026-10-19)
