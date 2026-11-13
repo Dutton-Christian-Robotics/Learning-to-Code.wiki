@@ -11,6 +11,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Things We've Learned](Things-We've-Learned)
 * [Using GitHub as a Team](Using-GitHub-as-a-Team)
 * [Robot Localization](Robot-Localization)
+* [PID Controllers](PID-Controllers)
 
 ## Agendas
 * [Monday October 19, 2026](2026-10-19)
