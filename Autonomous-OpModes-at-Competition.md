@@ -1,0 +1,9 @@
+## What does a competitive auton do or need to know?
+- which of the game tasks it's going to try and achieve
+
+## What needs to be taken into account?
+- Does alliance color alter anything about field geometry or where we need to go to accomplish tasks?
+- In which directions is the field symmetrical? Linearly side-to-side? Front-to-back? Diagonally or rotationally symmetrical?
+- Where on the field are robots allowed to start?
+- How many different types of tasks are there to complete in auton?
+- What is our alliance partner likely to want to do, and how can we accommodate that?
