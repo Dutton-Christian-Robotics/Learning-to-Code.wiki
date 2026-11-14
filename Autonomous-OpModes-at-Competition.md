@@ -7,3 +7,4 @@
 - Where on the field are robots allowed to start?
 - How many different types of tasks are there to complete in auton?
 - What is our alliance partner likely to want to do, and how can we accommodate that?
+- What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
