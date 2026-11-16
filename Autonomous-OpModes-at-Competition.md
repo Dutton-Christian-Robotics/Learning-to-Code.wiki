@@ -13,4 +13,5 @@
 
 ## Why do we have so many base class options for auton?
 It’s just like we’ve been talking all along: part of programming is building a higher-order vocabulary that is closer to human goals.
+
 Part of that is about reducing unneeded complexity in the code we write. If we determine there’s a good clear way to do something, or questions that we don’t need to ask every time, abstract those away. 
