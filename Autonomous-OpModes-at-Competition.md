@@ -1,5 +1,6 @@
 ## What does a competitive auton do or need to know?
-- which of the game tasks it's going to try and achieve
+- which of the game tasks are we going to try and achieve
+- which alliance are we a part of
 
 ## What needs to be taken into account?
 - Does alliance color alter anything about field geometry or where we need to go to accomplish tasks?
