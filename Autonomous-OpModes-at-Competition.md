@@ -20,13 +20,13 @@ In order to separate out what should happen after the init button and start butt
 - `isStarted()`: has the start button (i.e. "play") been pressed?
 - `isStopRequested()`: should we be stopping (e.g. the stop button has been pressed).
 
-## How DRY do we need / can we get our opmodes to be?
+## Is "simple" enough?
 The basic structure that OpMode and LinearOpMode give us is all we need if we're learning to program or we're writing a simple opmode to run as a utility (e.g. "let's test that motor" or "can we sense AprilTags?"). We are given:
 - A recipe for where to put our code (i.e. `runOpMode`)
 - Access to the robot's hardware through `hardwareMap`
 - A way to communicate information back to the driver through `telemetry`
 
-In a real competition setting, there's a lot of additional information that we need to keep track of. Some of this is information the drive team needs to know to select the right opmode. Some of it is information that will actually make it into our code.:
+In a competition setting, there's additional information that we need to keep track of. Some of this is information the drive team needs to know to select the right opmode. Some of it is information that will actually make it into our code.
 - How many different types of tasks are there to complete in auton? Which of them are we trying to achieve?
 - Which alliance are we a part of? Does alliance color alter anything about field geometry or where we need to go to accomplish tasks?
 - In which directions is the field symmetrical? Linearly side-to-side? Front-to-back? Diagonally or rotationally symmetrical?
@@ -34,15 +34,20 @@ In a real competition setting, there's a lot of additional information that we n
 - What is our alliance partner likely to want to do, and how can we accommodate that? Are there certain starting positions on the field that may be more desirable (e.g. teams with less programming experience will have an easier time starting in certain places, or teams with more experience will want to start in certain places that maximize scoring)?
 - Are there things we need to wait on for before we can act (e.g. hive tipping in BIOBUZZ)?
 
-Once we start writing multiple autonomous opmodes
+## Applying DRY and SOC to competition opmodes
+Depending on the game and how much we're trying to accomplish, it's not unusual to have half-a-dozen to a dozen different autonomous opmodes. Once we have even a few opmodes that do many of the same things and only vary in small details, there's a lot of opportunity for using good programming design principles.
+- **Don't Repeat Yourself**: there are some things that all our opmodes will do. Each will have the exact same robot variable instantiated from the same robot class. In every match we'll either be on the Red or Blue alliance. And the code it takes to accomplish certain tasks will be the same from opmode to opmode (e.g. there may be one good shooting position that we'll need to return to over and over).
+- **Separation of Concerns**: the most well-written autonomous opmode is the one where a programmer can focus only on the specific tasks that the opmode is trying to accomplish. Any other tasks that might need to or should happen along the way (e.g. do we want the robot's LEDs to blink the color of the alliance?) should be taken care of somewhere else.
+
+Throughout the time that we've been learning to program, we've been talking about how part of programming is putting together a higher-order vocabulary that reads **more** like a statement of what we, as humans, want to happen and **less** like a list of specific mechanical actions. One of the reasons we do this is that it reduces unneeded complexity in the code we write. If we determine there’s a good clear way to do something, or questions that we don’t need to ask every time, let's write them perfectly once and then abstract those away. For example:
+- It's better to say "drive forward" than it is to say "turn the back left motor on rotating counter clockwise, the front left motor rotating counter clockwise, the front right rotating clockwise, and the back left rotating clockwise."
+- It's better for to say "shoot our preloaded pollen, pick-up more from the garden, shoot those, and then park" than it is to list out all the specific commands that make up those actions.
 
 ## In planning possible autons, what needs to be taken into account?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
 
 ## Why do we have so many base class options for auton?
 It’s just like we’ve been talking all along: part of programming is building a higher-order vocabulary that is closer to human goals.
-
-Part of that is about reducing unneeded complexity in the code we write. If we determine there’s a good clear way to do something, or questions that we don’t need to ask every time, abstract those away.
 
 
 ### BuzzBotAutonomousOpMode
