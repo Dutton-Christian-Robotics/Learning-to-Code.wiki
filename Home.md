@@ -13,6 +13,7 @@ Welcome to the Dutton Christian "Learning to Code" repository. This site will he
 * [Robot Localization](Robot-Localization)
 * [PID Controllers](PID-Controllers)
 * [State Machines](State-Machines)
+* [DefenderStateMachine](DefenderStateMachine)
 * [Autonomous OpModes at Competition](Autonomous-OpModes-at-Competition)
 
 ## Agendas
