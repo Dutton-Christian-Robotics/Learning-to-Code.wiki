@@ -52,6 +52,9 @@ This class extends from LinearOpMode and fills in a lot of the details that are 
 - It uses the alliance information to set the LED colors—both after init and while the opmode is running.
 - It takes care of any system changes that need to happen before moving into teleop (e.g. making sure the gate is in the blocking position)
 
+To use BuzzBotAutonomousOpMode as your base class, the only function/method you need to provide is:
+- `performAutonomous()`
+
 ## In planning possible autons, what needs to be taken into account?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
 
