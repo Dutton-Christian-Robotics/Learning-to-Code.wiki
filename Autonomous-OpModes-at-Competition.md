@@ -43,6 +43,10 @@ Throughout the time that we've been learning to program, we've been talking abou
 - It's better to say "drive forward" than it is to say "turn the back left motor on rotating counter clockwise, the front left motor rotating counter clockwise, the front right rotating clockwise, and the back left rotating clockwise."
 - It's better for to say "shoot our preloaded pollen, pick-up more from the garden, shoot those, and then park" than it is to list out all the specific commands that make up those actions.
 
+## Base opmodes to extend when writing competition autons
+
+### BuzzBotAutonomousOpMode
+
 ## In planning possible autons, what needs to be taken into account?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
 
@@ -50,4 +54,3 @@ Throughout the time that we've been learning to program, we've been talking abou
 It’s just like we’ve been talking all along: part of programming is building a higher-order vocabulary that is closer to human goals.
 
 
-### BuzzBotAutonomousOpMode
