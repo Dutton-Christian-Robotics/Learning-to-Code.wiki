@@ -46,6 +46,11 @@ Throughout the time that we've been learning to program, we've been talking abou
 ## Base opmodes to extend when writing competition autons
 
 ### BuzzBotAutonomousOpMode
+This class extends from LinearOpMode and fills in a lot of the details that are relevant to us in BIOBUZZ.
+- It defines and instantiates the `BuzzBot bot` variable.
+- It uses the vision system to identify what color our alliance is (note that this may not be possible in every season based on field layout and starting position).
+- It uses the alliance information to set the LED colors—both after init and while the opmode is running.
+- It takes care of any system changes that need to happen before moving into teleop (e.g. making sure the gate is in the blocking position)
 
 ## In planning possible autons, what needs to be taken into account?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
