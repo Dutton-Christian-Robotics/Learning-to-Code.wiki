@@ -23,3 +23,15 @@ The most basic way to implement an opmode. When you extend it with your own clas
 - `start()` _(optional)_: is called one time after the start button is pressed
 - `loop()`: is called repeatedly until the opmode is stopped
 - `stop()` _(optional)_: is called once after the opmode has been stopped
+
+### LinearOpMode
+This class extends OpMode and simplifies how to write code.
+- `runOpMode()`: all code to run during the opmode is contained in this single function.
+
+In order to separate out what should happen after the init button and start buttons are pressed, respectively, LinearOpMode gives you a number of helper functions.
+- `waitForStart()`: constantly loops until the start button has been pressed, at which point your opmode will continue executing its code
+- `sleep()`: pauses execution of additional code. Very useful when actions take time and you don't want anything else to take place in the mean time.
+- `opModeIsActive()`: returns a true value after the start button has been pressed and before the stop button has been pressed or the opmode has died due to an error. This value can be used to break out of lops inside your runOpMode method. The value will be false both before the start button has been pressed as well as after the stop button has been pressed or there's been a significant error.
+- `opModeInInit()`: returns true when the opmode has not yet been started but it has been inited and has not been requested to stop.
+- `isStarted()`: has the start button (i.e. "play") been pressed?
+- `isStopRequested()`: should we be stopping (e.g. the stop button has been pressed).
