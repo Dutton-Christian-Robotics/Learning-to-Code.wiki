@@ -57,7 +57,8 @@ To use BuzzBotAutonomousOpMode as your base class, the only functions/methods yo
 - `performAutonomous()`: whether it's just a linear set of commands or a loop, this is now the location for the code you write. This itself is only called once, so you'll need to manage any loops on your own.
 
 ### BuzzBotStateMachineAutonomousOpMode
-A state-machine based opmode functions a little differently. There's no need to manually create a loop. The state machine itself handles stepping through each state, and each state itself handles when it's done or not. The only thing that needs to be done is to set the states that the state machine will work through.
+A state-machine based opmode functions a little differently. There's no need to manually create a loop. The state machine itself handles stepping through each state, and each state itself handles when it's done or not. The only thing that needs to be done is to set the states that the state machine will work through. To do so, you only need to override:
+- `setup()`
 
 
 ## In planning possible autons, what needs to be taken into account?
