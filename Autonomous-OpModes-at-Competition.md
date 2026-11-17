@@ -20,18 +20,23 @@ In order to separate out what should happen after the init button and start butt
 - `isStarted()`: has the start button (i.e. "play") been pressed?
 - `isStopRequested()`: should we be stopping (e.g. the stop button has been pressed).
 
+## How DRY do we need / can we get our opmodes to be?
+The basic structure that OpMode and LinearOpMode give us is all we need if we're learning to program or we're writing a simple opmode to run as a utility (e.g. "let's test that motor" or "can we sense AprilTags?"). We are given:
+- A recipe for where to put our code (i.e. `runOpMode`)
+- Access to the robot's hardware through `hardwareMap`
+- A way to communicate information back to the driver through `telemetry`
 
-## What does a competitive auton do or need to know?
-- which of the game tasks are we going to try and achieve
-- which alliance are we a part of
--where are we starting
+In a real competition setting, there's a lot of additional information that we need to keep track of. Some of this is information the drive team needs to know to select the right opmode. Some of it is information that will actually make it into our code.:
+- How many different types of tasks are there to complete in auton? Which of them are we trying to achieve?
+- Which alliance are we a part of? Does alliance color alter anything about field geometry or where we need to go to accomplish tasks?
+- In which directions is the field symmetrical? Linearly side-to-side? Front-to-back? Diagonally or rotationally symmetrical?
+- Where on the field are robots allowed to start? Where is the best place to start for what we want to accomplish?
+- What is our alliance partner likely to want to do, and how can we accommodate that? Are there certain starting positions on the field that may be more desirable (e.g. teams with less programming experience will have an easier time starting in certain places, or teams with more experience will want to start in certain places that maximize scoring)?
+- Are there things we need to wait on for before we can act (e.g. hive tipping in BIOBUZZ)?
+
+Once we start writing multiple autonomous opmodes
 
 ## In planning possible autons, what needs to be taken into account?
-- Does alliance color alter anything about field geometry or where we need to go to accomplish tasks?
-- In which directions is the field symmetrical? Linearly side-to-side? Front-to-back? Diagonally or rotationally symmetrical?
-- Where on the field are robots allowed to start?
-- How many different types of tasks are there to complete in auton?
-- What is our alliance partner likely to want to do, and how can we accommodate that?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
 
 ## Why do we have so many base class options for auton?
