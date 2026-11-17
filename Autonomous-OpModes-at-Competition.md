@@ -35,3 +35,5 @@ In order to separate out what should happen after the init button and start butt
 - `opModeInInit()`: returns true when the opmode has not yet been started but it has been inited and has not been requested to stop.
 - `isStarted()`: has the start button (i.e. "play") been pressed?
 - `isStopRequested()`: should we be stopping (e.g. the stop button has been pressed).
+
+### BuzzBotAutonomousOpMode
