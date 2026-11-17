@@ -56,10 +56,9 @@ To use BuzzBotAutonomousOpMode as your base class, the only functions/methods yo
 - `setup()` _(optional)_: put here any things you need to do before the rest of the opmode runs. This code executes even before the vision system senses the alliance color.
 - `performAutonomous()`: whether it's just a linear set of commands or a loop, this is now the location for the code you write. This itself is only called once, so you'll need to manage any loops on your own.
 
+### BuzzBotStateMachineAutonomousOpMode
+A state-machine based op mode functions a little differently. There's no need to create a 
+
+
 ## In planning possible autons, what needs to be taken into account?
 - What is the minimum amount of information we need to provide in opmode names so that the drive team knows which to choose
-
-## Why do we have so many base class options for auton?
-It’s just like we’ve been talking all along: part of programming is building a higher-order vocabulary that is closer to human goals.
-
-
